@@ -1,0 +1,12 @@
+# secrets
+.env
+*.key
+# input data and results (may contain personal data)
+photos/
+work/
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
