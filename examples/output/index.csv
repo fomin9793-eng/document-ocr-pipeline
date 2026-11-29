@@ -1,0 +1,5 @@
+﻿Volume;Page;Document;Date;Author;Persons;Confidence;Handwritten;Corrections;Photo;Model
+1;;volume cover;;;;high;;;cover.jpg;google/gemini-2.5-flash
+1;1;service agreement;2023-02-14;Northwind Facility Services Ltd.;J. Smith (client representative);high;;;p1.jpg;google/gemini-2.5-flash
+1;2;inspection report;2023-03-01;M. Brown, technician;M. Brown (technician);medium;yes;date 01.03 overwritten;p2.jpg;google/gemini-2.5-flash
+1;4;invoice;2023-03-10;Northwind Facility Services Ltd.;;high;;;p4.jpg;google/gemini-2.5-flash
